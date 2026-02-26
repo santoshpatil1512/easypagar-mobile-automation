@@ -11,7 +11,7 @@ class SidebarPage extends BasePage {
   }
 
   get sidebarContainer() {
-    return $(`android=new UiSelector().className("android.view.ViewGroup").instance(78)`);
+    return $(`android=new UiSelector().className("android.view.ViewGroup").instance(79)`);
   }
 
   /* ---------- Actions ---------- */

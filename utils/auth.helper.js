@@ -1,6 +1,6 @@
 import LoginPage from "../pageobjects/login.page.js";
-import SidebarPageEmployee from "../pageobjects/Employee/sidebar.page.js";
-import DashboardPageEmployee from "../pageobjects/Employee/dashboard.page.js";
+import SidebarPageEmployee from "../pageobjects/Employee/Sidebar/sidebar.page.js";
+import DashboardPageEmployee from "../pageobjects/Employee/Dashboard/dashboard.page.js";
 
 import SidebarPageAdmin from "../pageobjects/Admin/sidebar.page.js";
 import DashboardPageAdmin from "../pageobjects/Admin/dashboard.page.js";

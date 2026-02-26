@@ -58,7 +58,8 @@ exports.config = {
       "appium:udid": "HQGYQ8SK8HAEUSH6",
       "appium:automationName": "UiAutomator2",
       "appium:newCommandTimeout": 300,
-      "appium:app": "./apps/EP192(13-02-26).apk",
+      // "appium:app": "./apps/EP192(13-02-26).apk",
+      "appium:app": "./apps/EP117(26-02-26).apk",
       "appium:autoGrantPermissions": true,
       "appium:autoGrantPermiignoreHiddenApiPolicyErrorssions": true,
       "appium:noReset": true,
@@ -272,8 +273,10 @@ exports.config = {
 
   suites: {
     employee: ["./test/employee/**/*.spec.js"],
-    attendance: ["./test/employee/Dashboard/*.spec.js"],
-    applyLeave: ["./test/employee/Dashboard/*.spec.js"],
+    attendance: ["./test/employee/Dashboard/userAttendance.spec.js"],
+    // applyLeave: ["./test/employee/Dashboard/*.spec.js"],
+    applyLeave: ["./test/employee/Dashboard/applyLeave.spec.js"],
+    applyExpense: ["./test/employee/Dashboard/applyExpense.spec.js"],
   },
 
   //Admin Suite

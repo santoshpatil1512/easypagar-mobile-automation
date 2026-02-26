@@ -1,6 +1,6 @@
 import AuthHelper from "../../../utils/auth.helper.js";
 import { users } from "../../../utils/users.js";
-import DashboardPage from "../../../pageobjects/Employee/dashboard.page.js";
+import DashboardPage from "../../../pageobjects/Employee/Dashboard/dashboard.page.js";
 import ApplyLeavePage from "../../../pageobjects/Employee/Dashboard/applyLeave.page.js";
 import LoginPage from "../../../pageobjects/login.page.js";
 

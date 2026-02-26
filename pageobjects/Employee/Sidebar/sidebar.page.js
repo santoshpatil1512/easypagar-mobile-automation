@@ -1,5 +1,5 @@
-import BasePage from "../base.page.js";
-import MobileUtils from "../../utils/mobile.utils.js";
+import BasePage from "../../base.page.js";
+import MobileUtils from "../../../utils/mobile.utils.js";
 
 class SidebarPage extends BasePage {
   get logoutOption() {
@@ -7,24 +7,22 @@ class SidebarPage extends BasePage {
   }
 
   get confirmYesButton() {
-    return $('android=new UiSelector().resourceId("android:id/button1")');
+    return $(`//android.widget.Button[@resource-id="android:id/button1"]`);
   }
-
   get sidebarContainer() {
-    return $(`android=new UiSelector().className("android.view.ViewGroup").instance(63)`);
+    return $(`android=new UiSelector().className("android.view.ViewGroup").instance(62)`);
   }
 
   /* ---------- Actions ---------- */
 
   async scrollToLogout(maxScrolls = 4) {
-
     // 1️⃣ FIRST → SCROLL UP
     for (let i = 0; i < maxScrolls; i++) {
       if (await this.logoutOption.isExisting()) {
         return;
       }
       console.log(`🔼 Scrolling UP (${i + 1})`);
-      await MobileUtils.swipeInsideElement(this.sidebarContainer, 'up');
+      await MobileUtils.swipeInsideElement(this.sidebarContainer, "up");
     }
 
     // 2️⃣ FALLBACK → SCROLL DOWN
@@ -33,11 +31,11 @@ class SidebarPage extends BasePage {
         return;
       }
       console.log(`🔽 Scrolling DOWN (${i + 1})`);
-      await MobileUtils.swipeInsideElement(this.sidebarContainer, 'down');
+      await MobileUtils.swipeInsideElement(this.sidebarContainer, "down");
     }
 
     // 3️⃣ FAIL HARD (correct behavior)
-    throw new Error('❌ Logout option not found after scrolling UP and DOWN');
+    throw new Error("❌ Logout option not found after scrolling UP and DOWN");
   }
 
   async selectLogoutOption() {

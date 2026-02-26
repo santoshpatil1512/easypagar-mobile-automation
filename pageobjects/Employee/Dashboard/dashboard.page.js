@@ -1,4 +1,4 @@
-import BasePage from "../base.page.js";
+import BasePage from "../../base.page.js";
 class DashboardPage extends BasePage {
   get dashboardIdentifierEmp() {
     return $(`//android.widget.TextView[@text='My Attendance']`);
@@ -28,6 +28,14 @@ class DashboardPage extends BasePage {
     await this.click(
       $(
         `//android.widget.ScrollView/android.view.ViewGroup/android.view.ViewGroup[5]/android.view.ViewGroup`,
+      ),
+    );
+  }
+
+      async clickApplyExpense() {
+    await this.click(
+      $(
+        `//android.widget.ScrollView/android.view.ViewGroup/android.view.ViewGroup[6]/android.view.ViewGroup`,
       ),
     );
   }
