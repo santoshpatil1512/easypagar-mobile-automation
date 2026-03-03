@@ -9,3 +9,5 @@ describe('Login - Logout Flow', () => {
   });
 
 });
+
+// C:\Users\HP\Desktop\easypagar-mobile-automation\apps\EasyPagarV1(28-02-26).apk

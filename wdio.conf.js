@@ -60,6 +60,7 @@ exports.config = {
       "appium:newCommandTimeout": 300,
       // "appium:app": "./apps/EP192(13-02-26).apk",
       "appium:app": "./apps/EP117(26-02-26).apk",
+      // "appium:app": "./apps/EasyPagarV1(28-02-26).apk",
       "appium:autoGrantPermissions": true,
       "appium:autoGrantPermiignoreHiddenApiPolicyErrorssions": true,
       "appium:noReset": true,

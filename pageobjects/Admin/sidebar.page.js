@@ -11,20 +11,21 @@ class SidebarPage extends BasePage {
   }
 
   get sidebarContainer() {
-    return $(`android=new UiSelector().className("android.view.ViewGroup").instance(79)`);
+    return $(
+      `android=new UiSelector().className("android.view.ViewGroup").instance(78)`,
+    );
   }
 
   /* ---------- Actions ---------- */
 
   async scrollToLogout(maxScrolls = 4) {
-
     // 1️⃣ FIRST → SCROLL UP
     for (let i = 0; i < maxScrolls; i++) {
       if (await this.logoutOption.isExisting()) {
         return;
       }
       console.log(`🔼 Scrolling UP (${i + 1})`);
-      await MobileUtils.swipeInsideElement(this.sidebarContainer, 'up');
+      await MobileUtils.swipeInsideElement(this.sidebarContainer, "up");
     }
 
     // 2️⃣ FALLBACK → SCROLL DOWN
@@ -33,11 +34,11 @@ class SidebarPage extends BasePage {
         return;
       }
       console.log(`🔽 Scrolling DOWN (${i + 1})`);
-      await MobileUtils.swipeInsideElement(this.sidebarContainer, 'down');
+      await MobileUtils.swipeInsideElement(this.sidebarContainer, "down");
     }
 
     // 3️⃣ FAIL HARD (correct behavior)
-    throw new Error('❌ Logout option not found after scrolling UP and DOWN');
+    throw new Error("❌ Logout option not found after scrolling UP and DOWN");
   }
 
   async selectLogoutOption() {
